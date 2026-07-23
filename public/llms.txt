@@ -1,0 +1,9 @@
+# Smart Village Complaint Portal
+
+> A bilingual (English/Telugu), AI-powered web portal that lets villagers report public issues — damaged roads, water supply, drainage, garbage, electricity, streetlights — and track resolution from local government.
+
+The portal provides complaint submission with photos and GPS, AI-powered categorization and routing, community upvoting, real-time status tracking, an interactive village map, and admin analytics for officers and administrators.
+
+## Pages
+- [Home](/): Overview of the portal, key features, how it works, and contact information.
+- [Sign in / Sign up](/auth): Account creation and sign-in for villagers, officers, and admins.
